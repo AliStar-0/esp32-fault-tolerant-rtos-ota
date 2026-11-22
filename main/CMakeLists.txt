@@ -7,3 +7,4 @@ idf_component_register(
         "."
     EMBED_TXTFILES
         "server_cert.pem"
+)
