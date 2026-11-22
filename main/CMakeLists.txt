@@ -5,4 +5,5 @@ idf_component_register(
         "sensor_driver.c"
     INCLUDE_DIRS
         "."
-)
+    EMBED_TXTFILES
+        "server_cert.pem"
